@@ -16,17 +16,15 @@ const { post } = Astro.props;
 const { Content } = await render(post);
 ---
 
-<Layout>
-    <div class="flex justify-center">
-        <div class="w-[65ch] flex flex-col">
-            <div id="header" class="flex flex-col gap-y-1">
-                <h1 class="text-5xl underline font-extrabold decoration-primary decoration-4">{post.data.title}</h1>
-                <h2 class="text-3xl">{post.data.description}</h2>
-            </div>
-            <Separator/>
-            <Prose>
-                <Content/>
-            </Prose>
+<Layout class="flex flex-col py-16 items-center">
+    <div class="flex flex-col gap-y-4 w-[65ch]">
+        <div id="header" class="flex flex-col gap-y-1">
+            <h1 class="text-h1 leading-none underline font-extrabold decoration-primary decoration-4">{post.data.title}</h1>
+            <h2 class="text-h2">{post.data.description}</h2>
         </div>
+        <Separator/>
+        <Prose>
+            <Content/>
+        </Prose>
     </div>
 </Layout>

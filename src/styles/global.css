@@ -8,6 +8,9 @@
     --color-secondary: #9166DD;
     --color-accent: #66B3DD;
 
-    --font-display: "Roboto", sans-serif;
+    --text-base: 1rem;
+    --text-h2: calc(1rem * 1.618);
+    --text-h1: calc(1rem * 1.618 * 1.618);
 
+    --font-display: "Roboto", sans-serif;
 }
