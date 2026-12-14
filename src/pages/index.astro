@@ -23,7 +23,8 @@ const posts = await getCollection("blog");
 <Layout class="flex flex-col py-16 items-center">
     <div class="flex flex-col gap-y-4 w-7/12">
         <div id="header" class="flex flex-col gap-y-1">
-            <h1 class="text-h1 leading-none underline font-extrabold decoration-primary decoration-4">Hello World! I'm DiffuseHyperion.</h1>
+            <h1 class="text-h1 leading-none underline font-extrabold decoration-primary decoration-4">Hello World! I'm
+                DiffuseHyperion.</h1>
             <p class="text-h2">I'm a full-stack web developer formally studying cybersecurity.</p>
         </div>
         <Separator/>
@@ -57,9 +58,13 @@ const posts = await getCollection("blog");
                     <p>InertiaAntiCheat is a Minecraft anti-cheat to prevent players from joining with unauthorized
                         mods.</p>
                     <p>
-                        It has <ExternalData client:visible link="https://api.modrinth.com/v2/project/inertiaanticheat"
-                                             property="downloads"/> downloads and <ExternalData client:visible link="https://api.modrinth.com/v2/project/inertiaanticheat"
-                                                                                                property="followers"/> followers on Modrinth, a mod distribution platform.
+                        It has {" "}
+                        <ExternalData client:visible link="https://api.modrinth.com/v2/project/inertiaanticheat"
+                                      property="downloads"/>
+                        {" "} downloads and {" "}
+                        <ExternalData client:visible link="https://api.modrinth.com/v2/project/inertiaanticheat"
+                                      property="followers"/>
+                        {" "} followers on Modrinth, a mod distribution platform.
                     </p>
                 </CardBody>
             </Card>
@@ -72,7 +77,10 @@ const posts = await getCollection("blog");
                 <CardBody>
                     <p>orchestrator is dohack.me's backend service to automatically deploy backend servers for
                         challenges.</p>
-                    <p>It can also automatically expose web servers to end-users via <ExternalLink href="https://traefik.io/traefik">Traefik</ExternalLink>.
+                    <p>
+                        It can also automatically expose web servers to end-users via{" "}
+                        <ExternalLink href="https://traefik.io/traefik">Traefik</ExternalLink>
+                        .
                     </p>
                 </CardBody>
             </Card>
