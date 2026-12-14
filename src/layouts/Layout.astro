@@ -1,5 +1,11 @@
 ---
 import "../styles/global.css"
+
+interface Props {
+    class?: string;
+}
+
+const { class: className } = Astro.props;
 ---
 
 <!doctype html>
@@ -10,7 +16,7 @@ import "../styles/global.css"
 		<meta name="generator" content={Astro.generator} />
 		<title>DiffuseHyperion's Site</title>
 	</head>
-	<body class="bg-gray-950 text-white font-display">
+	<body class:list={[className, "bg-gray-950 text-white font-display"]}>
 		<slot />
 	</body>
 </html>

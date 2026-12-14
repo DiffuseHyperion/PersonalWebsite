@@ -1,15 +1,16 @@
 @import url("https://fonts.googleapis.com/css2?family=Roboto&display=swap");
 @import "tailwindcss";
 
+@plugin "@tailwindcss/typography";
+
 @theme {
     --color-primary: #6677DD;
     --color-secondary: #9166DD;
     --color-accent: #66B3DD;
 
+    --text-base: 1rem;
+    --text-h2: calc(1rem * 1.618);
+    --text-h1: calc(1rem * 1.618 * 1.618);
+
     --font-display: "Roboto", sans-serif;
-
-}
-
-a {
-    @apply underline text-accent cursor-pointer;
 }
